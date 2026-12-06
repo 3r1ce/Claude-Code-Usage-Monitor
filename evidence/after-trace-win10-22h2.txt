@@ -1,0 +1,233 @@
+﻿# WinEvent trace, after build (ccum-after.exe). Part 1: 10 widget iterations. Part 2 (after the line of dashes): notification-area icon step.
+2026-12-06T03:31:09.364Z # hooked events 0x0003-0x0007, WINEVENT_OUTOFCONTEXT, all processes
+2026-12-06T03:31:09.380Z # test after; exe ccum-after.exe --no-poll --allow-multiple, pid 14256; OS Microsoft Windows NT 10.0.19045.0; system DPI 96
+2026-12-06T03:31:19.407Z # top-level windows of the app: 0x1008C0 cls=CCUMThemeMirror pid=14256 visible=False; 0x320716 cls=CCUMThemeMirror pid=14256 visible=False; 0x2806CA cls=CCUMThemeMirror pid=14256 visible=False; 0x1C055C cls=CCUMThemeMirror pid=14256 visible=False; 0x1704C6 cls=CCUMThemeMirror pid=14256 visible=False; 0x1D04BE cls=CCUMThemeMirror pid=14256 visible=False; 0x3C045E cls=CCUMThemeMirror pid=14256 visible=False; 0x34044A cls=CCUMThemeMirror pid=14256 visible=False; 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 visible=False; 0x4F0366 cls=IME pid=14256 visible=False
+2026-12-06T03:31:19.430Z # surface 0x3803B2 cls=ClaudeCodeUsageSurface pid=14256 rect 1398,994-1615,1040 visible=True child of Shell_TrayWnd=True parent=0x10126 cls=Shell_TrayWnd pid=4528 root=0x10126 cls=Shell_TrayWnd pid=4528
+2026-12-06T03:31:19.430Z # Shell_TrayWnd rect 0,1000-1918,1040
+2026-12-06T03:31:19.430Z # other instances of the app already running (not under test, left alone): pid 13004
+2026-12-06T03:31:19.446Z # window at the click point 1506,1017 = 0xB40898 cls=ClaudeCodeUsageSurface pid=13004
+2026-12-06T03:31:19.462Z # the centre is covered by another window; using the point 1612,1019 = 0x3803B2 cls=ClaudeCodeUsageSurface pid=14256
+2026-12-06T03:31:19.468Z # the app was started with APPDATA=C:\Users\bryce.cameron\claude\cars_lab\ccum_pr252\appdata (private settings folder for the test)
+2026-12-06T03:31:19.484Z # [after widget 1/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:19.712Z MENUPOPUPEND   keys=L-- cur=700,420 hwnd=0x44069C cls=(none) pid=0 exe=Idle
+2026-12-06T03:31:19.719Z MENUEND        keys=L-- cur=700,420 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:31:20.779Z # [after widget 1/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:20.780Z # [after widget 1/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:21.086Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:21.101Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:21.117Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x5605A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:21.352Z # [after widget 1/10] menu window 0x5605A2, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:21.367Z # [after widget 1/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:21.799Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x4006AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:23.094Z # [after widget 1/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:23.094Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x4006AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:23.383Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x5605A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:23.388Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:23.670Z # [after widget 1/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:24.408Z # [after widget 2/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:24.640Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:25.704Z # [after widget 2/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:25.704Z # [after widget 2/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:26.030Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:26.030Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:26.046Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x5705A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:26.307Z # [after widget 2/10] menu window 0x5705A2, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:26.307Z # [after widget 2/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:26.724Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x4106AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:28.024Z # [after widget 2/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:28.024Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x4106AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:28.313Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x5705A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:28.313Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:28.599Z # [after widget 2/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:29.321Z # [after widget 3/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:29.536Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:30.597Z # [after widget 3/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:30.597Z # [after widget 3/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:30.919Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:30.934Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:30.934Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x5805A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:31.182Z # [after widget 3/10] menu window 0x5805A2, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:31.182Z # [after widget 3/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:31.597Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x4206AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:32.925Z # [after widget 3/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:32.925Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x4206AE cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:33.210Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x5805A2 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:33.210Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:33.507Z # [after widget 3/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:34.227Z # [after widget 4/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:34.447Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:35.507Z # [after widget 4/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:35.519Z # [after widget 4/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:35.832Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:35.837Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:35.853Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x1B0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:36.100Z # [after widget 4/10] menu window 0x1B0678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:36.100Z # [after widget 4/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:36.522Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8308B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:37.807Z # [after widget 4/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:37.807Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8308B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:38.092Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x1B0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:38.092Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:38.377Z # [after widget 4/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:39.081Z # [after widget 5/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:39.282Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:40.328Z # [after widget 5/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:40.328Z # [after widget 5/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:40.665Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:40.665Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:40.681Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x1C0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:40.936Z # [after widget 5/10] menu window 0x1C0678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:40.936Z # [after widget 5/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:41.344Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8408B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:42.581Z # [after widget 5/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:42.581Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8408B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:42.887Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x1C0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:42.887Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:43.182Z # [after widget 5/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:43.893Z # [after widget 6/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:44.110Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:45.160Z # [after widget 6/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:45.160Z # [after widget 6/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:45.461Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:45.461Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:45.484Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x1D0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:45.716Z # [after widget 6/10] menu window 0x1D0678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:45.716Z # [after widget 6/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:46.127Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8508B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:47.415Z # [after widget 6/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:47.415Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8508B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:47.717Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x1D0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:47.717Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:48.018Z # [after widget 6/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:48.723Z # [after widget 7/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:48.925Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:49.975Z # [after widget 7/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:49.975Z # [after widget 7/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:50.294Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:50.294Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:50.314Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x1E0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:50.548Z # [after widget 7/10] menu window 0x1E0678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:50.548Z # [after widget 7/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:50.949Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8608B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:52.200Z # [after widget 7/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:52.200Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8608B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:52.508Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x1E0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:52.508Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:52.804Z # [after widget 7/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:53.528Z # [after widget 8/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:53.747Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:54.797Z # [after widget 8/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:54.797Z # [after widget 8/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:55.136Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:55.136Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:55.152Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x1F0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:55.384Z # [after widget 8/10] menu window 0x1F0678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:31:55.384Z # [after widget 8/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:31:55.797Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8708B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:57.091Z # [after widget 8/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:31:57.091Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8708B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:31:57.377Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x1F0678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:31:57.377Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:57.681Z # [after widget 8/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:31:58.387Z # [after widget 9/10] ---- start: click Notepad at 700,420
+2026-12-06T03:31:58.603Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:31:59.657Z # [after widget 9/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:31:59.657Z # [after widget 9/10] right-click the widget surface at 1612,1019
+2026-12-06T03:31:59.981Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:59.996Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:31:59.996Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x200678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:32:00.257Z # [after widget 9/10] menu window 0x200678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:32:00.257Z # [after widget 9/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:32:00.658Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8808B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:32:01.939Z # [after widget 9/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:32:01.939Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8808B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:32:02.234Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x200678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:32:02.234Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:32:02.536Z # [after widget 9/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:32:03.265Z # [after widget 10/10] ---- start: click Notepad at 700,420
+2026-12-06T03:32:03.510Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:32:04.561Z # [after widget 10/10] foreground before the right-click = 0x9806BA cls=Notepad pid=84
+2026-12-06T03:32:04.561Z # [after widget 10/10] right-click the widget surface at 1612,1019
+2026-12-06T03:32:04.859Z FOREGROUND     keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:32:04.859Z MENUSTART      keys=--- cur=1612,1019 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:32:04.875Z MENUPOPUPSTART keys=--- cur=1612,1019 hwnd=0x210678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:32:05.122Z # [after widget 10/10] menu window 0x210678, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:32:05.122Z # [after widget 10/10] hover item 2 'Providers' at 1705,910
+2026-12-06T03:32:05.535Z MENUPOPUPSTART keys=--- cur=1705,910 hwnd=0x8908B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:32:06.853Z # [after widget 10/10] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256
+2026-12-06T03:32:06.853Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x8908B0 cls=#32768 pid=14256 exe=ccum-after (submenu)
+2026-12-06T03:32:07.161Z MENUPOPUPEND   keys=--K cur=1705,910 hwnd=0x210678 cls=#32768 pid=14256 exe=ccum-after
+2026-12-06T03:32:07.161Z MENUEND        keys=--K cur=1705,910 hwnd=0x4D06D8 cls=ClaudeCodeUsageMonitor pid=14256 exe=ccum-after
+2026-12-06T03:32:07.445Z # [after widget 10/10] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:32:08.178Z # notification icons, visible area: OneDrive
+Closing ; OneDrive
+Not signed in ; Meet Now ; Network
+Internet access ; Speakers: 67%
+2026-12-06T03:32:08.193Z # notification icons, overflow flyout: WireGuard: Inactive ; Safely Remove Hardware and Eject Media ; VMware Tools ; Windows Security - Actions recommended. ; Copilot ; Claude ; Claude ; Claude Code Usage Monitor: AI Usage Monitor
+Claude Code (Default): HTTP 429: Too Many Requests. Retrying at the next refresh
+2026-12-06T03:32:08.417Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x9806BA cls=Notepad pid=84 exe=notepad
+2026-12-06T03:32:09.280Z # [after tray 1] the icon is in the overflow flyout; clicking the chevron
+2026-12-06T03:32:09.497Z FOREGROUND     keys=L-- cur=1627,1020 hwnd=0x10126 cls=Shell_TrayWnd pid=4528 exe=explorer
+2026-12-06T03:32:09.563Z FOREGROUND     keys=--- cur=1627,1020 hwnd=0x1015C cls=NotifyIconOverflowWindow pid=4528 exe=explorer
+2026-12-06T03:32:10.483Z # [after tray 1] icon 'Claude Code Usage Monitor: AI Usage Monitor
+Claude Code (Default): HTTP 429: Too Many Requests. Retrying at the next refresh' in the overflow flyout at 1627,980; right-click
+2026-12-06T03:32:10.809Z FOREGROUND     keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:32:10.826Z MENUSTART      keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:32:10.841Z MENUPOPUPSTART keys=--- cur=1627,980 hwnd=0x8A08B0 cls=#32768 pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:32:11.135Z # DRIVER ERROR: Cannot convert argument "hwnd", with value: "9046192", for "PidOf" to type "System.IntPtr": "Cannot convert the "System.Object[]" value of type "System.Object[]" to type "System.IntPtr"."
+2026-12-06T03:32:11.135Z # ending the app and Notepad
+2026-12-06T03:32:11.151Z # unhooked
+# ------------------------------------------------------------
+2026-12-06T03:32:49.535Z # hooked events 0x0003-0x0007, WINEVENT_OUTOFCONTEXT, all processes
+2026-12-06T03:32:49.551Z # test after-tray; exe ccum-after.exe --no-poll --allow-multiple, pid 4512; OS Microsoft Windows NT 10.0.19045.0; system DPI 96
+2026-12-06T03:32:59.615Z # top-level windows of the app: 0x4F06D8 cls=CCUMThemeMirror pid=4512 visible=False; 0x2A06CA cls=CCUMThemeMirror pid=4512 visible=False; 0x890590 cls=CCUMThemeMirror pid=4512 visible=False; 0x1E055C cls=CCUMThemeMirror pid=4512 visible=False; 0x1904C6 cls=CCUMThemeMirror pid=4512 visible=False; 0x1F04BE cls=CCUMThemeMirror pid=4512 visible=False; 0x3E045E cls=CCUMThemeMirror pid=4512 visible=False; 0x36044A cls=CCUMThemeMirror pid=4512 visible=False; 0x7006C6 cls=ClaudeCodeUsageMonitor pid=4512 visible=False; 0x3706DC cls=IME pid=4512 visible=False
+2026-12-06T03:32:59.615Z # surface 0x3A03B2 cls=ClaudeCodeUsageSurface pid=4512 rect 1398,994-1615,1040 visible=True child of Shell_TrayWnd=True parent=0x10126 cls=Shell_TrayWnd pid=4528 root=0x10126 cls=Shell_TrayWnd pid=4528
+2026-12-06T03:32:59.615Z # Shell_TrayWnd rect 0,1000-1918,1040
+2026-12-06T03:32:59.630Z # other instances of the app already running (not under test, left alone): pid 13004
+2026-12-06T03:32:59.646Z # window at the click point 1506,1017 = 0xB40898 cls=ClaudeCodeUsageSurface pid=13004
+2026-12-06T03:32:59.649Z # the centre is covered by another window; using the point 1612,1019 = 0x3A03B2 cls=ClaudeCodeUsageSurface pid=4512
+2026-12-06T03:32:59.665Z # the app was started with APPDATA=C:\Users\bryce.cameron\claude\cars_lab\ccum_pr252\appdata (private settings folder for the test)
+2026-12-06T03:32:59.713Z # notification icons, visible area: OneDrive
+Closing ; OneDrive
+Not signed in ; Meet Now ; Network
+Internet access ; Speakers: 67%
+2026-12-06T03:32:59.722Z # notification icons, overflow flyout: WireGuard: Inactive ; Safely Remove Hardware and Eject Media ; VMware Tools ; Windows Security - Actions recommended. ; Copilot ; Claude ; Claude ; Claude Code Usage Monitor: AI Usage Monitor
+Claude Code (Default): HTTP 429: Too Many Requests. Retrying at the next refresh
+2026-12-06T03:33:00.819Z # [after-tray tray 1] the icon is in the overflow flyout; clicking the chevron
+2026-12-06T03:33:01.057Z FOREGROUND     keys=L-- cur=1627,1020 hwnd=0x10126 cls=Shell_TrayWnd pid=4528 exe=explorer
+2026-12-06T03:33:01.116Z FOREGROUND     keys=--- cur=1627,1020 hwnd=0x1015C cls=NotifyIconOverflowWindow pid=4528 exe=explorer
+2026-12-06T03:33:02.023Z # [after-tray tray 1] icon 'Claude Code Usage Monitor: AI Usage Monitor
+Claude Code (Default): HTTP 429: Too Many Requests. Retrying at the next refresh' in the overflow flyout at 1627,980; right-click
+2026-12-06T03:33:02.352Z FOREGROUND     keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:02.367Z MENUSTART      keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:02.367Z MENUPOPUPSTART keys=--- cur=1627,980 hwnd=0x200830 cls=#32768 pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:02.691Z # [after-tray tray 1] menu windows open after the right-click belong to pid: 13004; build under test is pid 4512; own build = False
+2026-12-06T03:33:03.009Z # [after-tray tray 1] menu window 0x200830, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:33:03.024Z # [after-tray tray 1] hover item 2 'Providers' at 1720,871
+2026-12-06T03:33:03.445Z MENUPOPUPSTART keys=--- cur=1720,871 hwnd=0x340716 cls=#32768 pid=13004 exe=claude-code-usage-monitor (submenu)
+2026-12-06T03:33:04.744Z # [after-tray tray 1] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0xB40898 cls=ClaudeCodeUsageSurface pid=13004
+2026-12-06T03:33:04.744Z MENUPOPUPEND   keys=--K cur=1720,871 hwnd=0x340716 cls=#32768 pid=13004 exe=claude-code-usage-monitor (submenu)
+2026-12-06T03:33:05.040Z MENUPOPUPEND   keys=--K cur=1720,871 hwnd=0x200830 cls=#32768 pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:05.040Z MENUEND        keys=--K cur=1720,871 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:05.335Z # [after-tray tray 1] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:33:05.578Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x3D03FA cls=Notepad pid=3980 exe=notepad
+2026-12-06T03:33:07.348Z # [after-tray tray 2] the icon is in the overflow flyout; clicking the chevron
+2026-12-06T03:33:07.553Z FOREGROUND     keys=L-- cur=1627,1020 hwnd=0x10126 cls=Shell_TrayWnd pid=4528 exe=explorer
+2026-12-06T03:33:07.610Z FOREGROUND     keys=--- cur=1627,1020 hwnd=0x1015C cls=NotifyIconOverflowWindow pid=4528 exe=explorer
+2026-12-06T03:33:08.519Z # [after-tray tray 2] icon 'Claude Code Usage Monitor: AI Usage Monitor
+Claude Code (Default): HTTP 429: Too Many Requests. Retrying at the next refresh' in the overflow flyout at 1627,980; right-click
+2026-12-06T03:33:08.841Z FOREGROUND     keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:08.857Z MENUSTART      keys=--- cur=1627,980 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:08.857Z MENUPOPUPSTART keys=--- cur=1627,980 hwnd=0x210830 cls=#32768 pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:09.165Z # [after-tray tray 2] menu windows open after the right-click belong to pid: 13004; build under test is pid 4512; own build = False
+2026-12-06T03:33:09.477Z # [after-tray tray 2] menu window 0x210830, 8 items: Refresh | Update Frequency > | Providers > | Settings > | Show widget | Open Dashboard |  | Exit
+2026-12-06T03:33:09.477Z # [after-tray tray 2] hover item 2 'Providers' at 1720,871
+2026-12-06T03:33:09.890Z MENUPOPUPSTART keys=--- cur=1720,871 hwnd=0x350716 cls=#32768 pid=13004 exe=claude-code-usage-monitor (submenu)
+2026-12-06T03:33:11.173Z # [after-tray tray 2] after 1.5 s hold: #32768 windows open now = 2, most seen = 2, foreground = 0xB40898 cls=ClaudeCodeUsageSurface pid=13004
+2026-12-06T03:33:11.173Z MENUPOPUPEND   keys=--K cur=1720,871 hwnd=0x350716 cls=#32768 pid=13004 exe=claude-code-usage-monitor (submenu)
+2026-12-06T03:33:11.462Z MENUPOPUPEND   keys=--K cur=1720,871 hwnd=0x210830 cls=#32768 pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:11.462Z MENUEND        keys=--K cur=1720,871 hwnd=0xB40898 cls=ClaudeCodeUsageSurface pid=13004 exe=claude-code-usage-monitor
+2026-12-06T03:33:11.751Z # [after-tray tray 2] pressed Escape 2 time(s); menus open now = 0
+2026-12-06T03:33:11.969Z FOREGROUND     keys=L-- cur=700,420 hwnd=0x3D03FA cls=Notepad pid=3980 exe=notepad
+2026-12-06T03:33:12.628Z # ending the app and Notepad
+2026-12-06T03:33:12.628Z # unhooked
